@@ -5,7 +5,7 @@ I recommend using Ollama:
 - It's local
 - Ollama loads and unloads models to save memory usage when you don't need it
 
-Of cours, you can install [Ollama](https://ollama.com/) from scratch using the installation provided by Ollama.
+Of course, you can install [Ollama](https://ollama.com/) from scratch using the installation provided by Ollama.
 
 **But, let me show you how I've installed it with Podman, using a Quadlet configuration.**
 
@@ -43,7 +43,7 @@ systemctl --user daemon-reload
 systemctl start ollama
 ```
 
-After a few second, you can use Ollama. The "11434" port should be opened.
+After a few seconds, you can use Ollama. The "11434" port should be opened.
 
 ## Pull a model
 
@@ -52,7 +52,7 @@ The tiniest model with good quality is probably the `gemma3n` model (by Google).
 - `e2b` smaller
 - `e4b` larger
 
-Both can easily run without GPU.
+Both can easily run without a GPU.
 
 Let's get it:
 
