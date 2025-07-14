@@ -1,8 +1,10 @@
 # Local Ollama with Podman
 
-You can install ollama from scratch using the installation provided by ollama.
+You can install [Ollama](https://ollama.com/) from scratch using the installation provided by Ollama.
 
 But, let me show you how I've installed it with Podman, using a Quadlet configuration.
+
+A container is easier to use and to remove. With Podman, the Quadlet helps to make a **user service** and ease the upgrade.
 
 ## Create the service
 
@@ -38,7 +40,7 @@ systemctl start ollama
 
 After a few second, you can use Ollama. The "11434" port should be opened.
 
-## PUll a model
+## Pull a model
 
 The tiniest model with good quality is probably the `gemma3n` model (by Google). There are 2 versions:
 
@@ -69,3 +71,28 @@ OLLAMA_MODEL=gemma3n:e2b
 ```
 
 And now, Ollama will be use. Congratulations!
+
+## Upgrading Ollama
+
+With the provided Quadlet, you can simply execute:
+
+```bash
+podman auto-update
+```
+
+This will update all images you've configured in Quadlets and restart corresponding services. Simple...
+
+## Uninstall Ollama container
+
+It's simple:
+
+```bash
+systemctl --user stop ollama
+rm ~/.config/containers/systemd/ollama.service
+systemctl --user daemon-reload
+
+# this can return error, sometimes systemd automatically
+# cleans up everything. But, in case of...
+podman rm ollama
+podman volumes rm ollama
+```
