@@ -87,6 +87,14 @@ podman auto-update
 
 This will update all images you've configured in Quadlets and restart corresponding services. Simple...
 
+For example, the last time I executed an upgrade:
+```
+Writing manifest to image destination
+            UNIT            CONTAINER              IMAGE                       POLICY      UPDATED
+            ollama.service  a689142ed986 (ollama)  docker.io/ollama/ollama     registry    true
+            ipfs.service    fba0e28a9001 (ipfs)    docker.io/ipfs/kubo:latest  registry    true
+```
+
 ## Uninstall Ollama container
 
 It's simple:
