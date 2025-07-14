@@ -1,8 +1,13 @@
 # Local Ollama with Podman
 
-You can install [Ollama](https://ollama.com/) from scratch using the installation provided by Ollama.
+I recommend using Ollama:
 
-But, let me show you how I've installed it with Podman, using a Quadlet configuration.
+- It's local
+- Ollama loads and unloads models to save memory usage when you don't need it
+
+Of cours, you can install [Ollama](https://ollama.com/) from scratch using the installation provided by Ollama.
+
+**But, let me show you how I've installed it with Podman, using a Quadlet configuration.**
 
 A container is easier to use and to remove. With Podman, the Quadlet helps to make a **user service** and ease the upgrade.
 
